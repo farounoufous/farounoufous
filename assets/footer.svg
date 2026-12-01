@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="Merci de votre visite">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1f2147"/>
+      <stop offset="0.6" stop-color="#3a45b8"/>
+      <stop offset="1" stop-color="#5b6ef5"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ffffff" fill-opacity="0.12"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="130" rx="22"/></clipPath>
+    <style>
+      .t { font: 600 26px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; letter-spacing: 1px; }
+      .s { font: 500 17px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #cdbff0; letter-spacing: 3px; }
+    </style>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="130" fill="url(#bg)"/>
+    <rect width="1200" height="130" fill="url(#dots)"/>
+    <text class="t" x="600" y="60" text-anchor="middle">Merci de votre visite</text>
+    <text class="s" x="600" y="92" text-anchor="middle">CONSTRUISONS QUELQUE CHOSE D'UTILE</text>
+  </g>
+</svg>
