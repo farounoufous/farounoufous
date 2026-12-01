@@ -4,7 +4,7 @@
 
 <br />
 
-<a href="https://yemi-seven.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-5b6ef5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://farounoufous.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-5b6ef5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/farou-noufous-07a6a8367/"><img src="https://img.shields.io/badge/LINKEDIN-4a5ae0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/farounoufous"><img src="https://img.shields.io/badge/GITHUB-1f2147?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
@@ -123,7 +123,7 @@
 
 ## Me contacter
 
-Une idée, une collaboration, une opportunité ? Le plus simple est de m'écrire sur [LinkedIn](https://www.linkedin.com/in/farou-noufous-07a6a8367/) ou via le formulaire de mon [portfolio](https://yemi-seven.vercel.app).
+Une idée, une collaboration, une opportunité ? Le plus simple est de m'écrire sur [LinkedIn](https://www.linkedin.com/in/farou-noufous-07a6a8367/) ou via le formulaire de mon [portfolio](https://farounoufous.vercel.app).
 
 <br />
 
